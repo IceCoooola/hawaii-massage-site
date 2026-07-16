@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Your Massage - Hawaii Massage</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <a href="index.html">🌺 Hawaii Massage</a>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="booking.html" class="active">Book Now</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <h1>Book Your Massage</h1>
+    <p>Reserve your healing session in just a few steps</p>
+  </section>
+
+  <main class="container">
+    <section class="booking-section">
+      <div class="booking-wrapper">
+        <div class="booking-form-container">
+          <h2>Appointment Details</h2>
+          <form id="bookingForm">
+            <div class="field">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" required />
+            </div>
+
+            <div class="field">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" required />
+            </div>
+
+            <div class="field">
+              <label for="service">Select Massage Type *</label>
+              <select id="service" required>
+                <option value="">-- Choose a service --</option>
+                <option value="Lomilomi">Lomilomi Massage</option>
+                <option value="Swedish">Swedish Massage</option>
+                <option value="Deep Tissue">Deep Tissue Massage</option>
+                <option value="Reflexology">Reflexology Massage</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="duration">Session Duration *</label>
+              <select id="duration" required>
+                <option value="">-- Choose duration --</option>
+                <option value="30">30 Minutes</option>
+                <option value="60">60 Minutes</option>
+                <option value="90">90 Minutes</option>
+                <option value="120">120 Minutes</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="specialist">Specialist *</label>
+              <select id="specialist" required>
+                <option value="">-- Choose specialist --</option>
+                <option value="Jenny">Jenny</option>
+                <option value="Any specialist">Any specialist</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>Payment Method *</label>
+              <div class="radio-row">
+                <label><input type="radio" name="payment" value="cash" checked /> Cash</label>
+                <label><input type="radio" name="payment" value="card" /> Card</label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="appointmentDate">Appointment Date *</label>
+              <input type="date" id="appointmentDate" required />
+            </div>
+
+            <div class="field">
+              <label for="time">Preferred Time *</label>
+              <input type="time" id="time" required />
+            </div>
+
+            <div class="field">
+              <label for="notes">Special Requests or Notes</label>
+              <textarea id="notes" rows="3" placeholder="Any areas of focus, allergies, etc."></textarea>
+            </div>
+
+            <button type="submit" class="cta-btn">Reserve My Appointment</button>
+          </form>
+        </div>
+
+        <div class="booking-summary" id="result" style="display: none;">
+          <div id="resultContent"></div>
+          <button onclick="document.getElementById('result').style.display='none'; document.getElementById('bookingForm').style.display='block';" class="btn-secondary">Book Another Appointment</button>
+        </div>
+      </div>
+
+      <div class="booking-info">
+        <h3>Booking Information</h3>
+        <div class="info-box">
+          <h4>Direct Booking</h4>
+          <p>Contact us at <a href="tel:4028741672">(402) 874-1672</a> to book directly</p>
+        </div>
+        <div class="info-box">
+          <h4>Our Hours</h4>
+          <p><strong>Monday - Saturday:</strong> 9:00 AM - 9:30 PM<br><strong>Sunday:</strong> 12:00 PM - 7:00 PM</p>
+        </div>
+        <div class="info-box">
+          <h4>Pricing</h4>
+          <p>30 min: $40 (cash) / $42 (card)<br>
+             60 min: $70 (cash) / $73 (card)<br>
+             90 min: $110 (cash) / $115 (card)<br>
+             120 min: $140 (cash) / $146 (card)</p>
+        </div>
+        <div class="info-box">
+          <h4>Walk-Ins Welcome</h4>
+          <p>No appointment needed, but reservations are recommended for guaranteed availability</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>Hawaii Massage</h4>
+        <p>Authentic Hawaiian healing in a serene sanctuary</p>
+      </div>
+      <div class="footer-section">
+        <h4>Hours</h4>
+        <p>Mon-Sat: 9:00 AM - 9:30 PM<br>Sun: 12:00 PM - 7:00 PM</p>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <p><a href="tel:4028741672">(402) 874-1672</a><br>Walk-ins welcome • Reservations recommended</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Hawaii Massage. All rights reserved. Aloha! 🌺</p>
+    </div>
+  </footer>
+
+  <script src="booking.js"></script>
+</body>
+</html>
